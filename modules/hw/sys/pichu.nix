@@ -2,7 +2,11 @@
 
 {
 
-  imports = [ ../cpu/intel.nix ../gpu/intel.nix ../wifi.nix ];
+  imports = [
+    ../cpu/intel.nix
+    ../gpu/intel/2019-comet-lake.nix
+    ../wifi.nix
+  ];
 
   # required for iwlwifi driver (fails silently without!)
   hardware.enableRedistributableFirmware = true;
