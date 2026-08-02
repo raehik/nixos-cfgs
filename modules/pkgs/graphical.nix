@@ -14,7 +14,7 @@ pkgs: with pkgs; [
   pavucontrol
   firefox
   chromium
-  hexchat
+  # hexchat # 2026-08-02: removed due to archived upstream & gtk2 dep
   sxiv
   zathura
   discord # TODO: unfree
