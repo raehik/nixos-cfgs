@@ -13,7 +13,8 @@
       intel-media-driver
       # intel-vaapi-driver # alternative to intel-media-driver
       # ^ apparently works better for Chromium-based browsers (untested 2026)
-      intel-media-sdk # for QSV hardware accel
+      # intel-media-sdk # for QSV hardware accel
+      # ^ 2026-08-02: EOL, CSVs/insecure. shite
     ];
   };
 
