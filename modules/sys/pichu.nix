@@ -9,6 +9,10 @@ let
     modF "sw/home-manager/user-home-pkgs" "raehik" (modF "pkgs/${pkgList}");
 in {
 
+  # TODO 2026-12-24
+  services.mullvad-vpn.enable     = true;
+  services.mullvad-vpn.gui.enable = true;
+
   nixpkgs.hostPlatform = "x86_64-linux";
   networking.hostName = "pichu";
   system.stateVersion = "22.11";
